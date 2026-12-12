@@ -5,17 +5,17 @@
 .gitignore                                  	@konecnyjakub
 
 # Release Management
-/_server.pbl					@konecnyjakub
+/_server.pbl									@konecnyjakub
 /changelog.md                               	@konecnyjakub
 /dist/                                      	@konecnyjakub
 .gitattributes                              	@konecnyjakub
 
 # Continous integration/deployment
 /.gitlab-ci.yml                             	@konecnyjakub
-/.github/workflows/				@konecnyjakub
+/.github/workflows/								@konecnyjakub
 
 # Translations
-/translations/wesnoth-The_Memories.pot		@konecnyjakub
+/translations/wesnoth-The_Memories.pot			@konecnyjakub
 /translations/wesnoth-The_Memories/cs.po    	@konecnyjakub
 
 # WML
