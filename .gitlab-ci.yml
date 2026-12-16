@@ -19,12 +19,6 @@ stages:
     name: addons/$WESNOTH_VERSION
     url: https://add-ons.wesnoth.org/$WESNOTH_VERSION/
 
-test:1.18:
-  <<: *test_job
-  image: konecnyjakub/wesnoth:1.18
-  variables:
-    WESNOTH_VERSION: "1.18"
-
 test:1.20:
   <<: *test_job
   image: konecnyjakub/wesnoth:1.20
