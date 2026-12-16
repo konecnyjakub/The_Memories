@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: The_Memories-1.18\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
-"POT-Creation-Date: 2026-05-01 16:49 UTC\n"
+"POT-Creation-Date: 2026-12-16 21:21 UTC\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -142,7 +142,7 @@ msgstr ""
 msgid "The Beginning"
 msgstr ""
 
-#. [side]: type=Elrilinde Elvish Sorceress # only sprite is different, i like the older one more, id=Elrilinde
+#. [side]: type=Elvish Sorceress, id=Elrilinde
 #. [side]: type=Elvish Captain, id=Tendriel
 #. [side]: type=Elrilinde Elvish Sorceress, id=Elrilinde
 #. [side]: type=Elrilinde Elvish Enchantress, id=Elrilinde
@@ -162,7 +162,7 @@ msgstr ""
 msgid "Elves"
 msgstr ""
 
-#. [side]: type=Elrilinde Elvish Sorceress # only sprite is different, i like the older one more, id=Elrilinde
+#. [side]: type=Elvish Sorceress, id=Elrilinde
 #. [side]: type=Elrilinde Elvish Sorceress, id=Elrilinde
 #. [side]: type=Elrilinde Elvish Enchantress, id=Elrilinde
 #: The_Memories/scenarios/01_The_Begining.cfg:21
@@ -363,17 +363,17 @@ msgid "Gioniel"
 msgstr ""
 
 #. [message]: speaker=second_unit
-#: The_Memories/scenarios/01_The_Begining.cfg:353
+#: The_Memories/scenarios/01_The_Begining.cfg:352
 msgid "I do not like killing others."
 msgstr ""
 
 #. [message]: speaker=Tendriel
-#: The_Memories/scenarios/01_The_Begining.cfg:357
+#: The_Memories/scenarios/01_The_Begining.cfg:356
 msgid "Me neither, milady. But we must get to their leader and they are blocking our way."
 msgstr ""
 
 #. [message]: speaker=Tendriel
-#: The_Memories/scenarios/01_The_Begining.cfg:405
+#: The_Memories/scenarios/01_The_Begining.cfg:404
 msgid "I can see more humans coming. We are doomed."
 msgstr ""
 
@@ -799,54 +799,54 @@ msgid "Tináclya"
 msgstr ""
 
 #. [message]: speaker=druid
-#: The_Memories/scenarios/04c_The_Vase.cfg:383
+#: The_Memories/scenarios/04c_The_Vase.cfg:382
 msgid "Thank you very much for saving me. Wait ... Is it you, milady?"
 msgstr ""
 
 #. [message]: speaker=Elrilinde
-#: The_Memories/scenarios/04c_The_Vase.cfg:387
+#: The_Memories/scenarios/04c_The_Vase.cfg:386
 msgid "Who are you? I cannot recognize you."
 msgstr ""
 
 #. [message]: speaker=guide
-#: The_Memories/scenarios/04c_The_Vase.cfg:391
+#: The_Memories/scenarios/04c_The_Vase.cfg:390
 msgid "Yes, it is Elrilindë but she lost all her memories."
 msgstr ""
 
 #. [message]: speaker=druid
 #. [message]: speaker=Elrilinde
-#: The_Memories/scenarios/04c_The_Vase.cfg:395
+#: The_Memories/scenarios/04c_The_Vase.cfg:394
 #: The_Memories/scenarios/04d_The_Heart.cfg:317
 msgid "I am sorry about it."
 msgstr ""
 
 #. [message]: speaker=Elrilinde
-#: The_Memories/scenarios/04c_The_Vase.cfg:399
+#: The_Memories/scenarios/04c_The_Vase.cfg:398
 msgid "But who are you?"
 msgstr ""
 
 #. [message]: speaker=guide
-#: The_Memories/scenarios/04c_The_Vase.cfg:403
+#: The_Memories/scenarios/04c_The_Vase.cfg:402
 msgid "She is Tináclya. She used to be our healer until ... until you expelled her."
 msgstr ""
 
 #. [message]: speaker=Elrilinde
-#: The_Memories/scenarios/04c_The_Vase.cfg:407
+#: The_Memories/scenarios/04c_The_Vase.cfg:406
 msgid "Why have I done it?"
 msgstr ""
 
 #. [message]: speaker=guide
-#: The_Memories/scenarios/04c_The_Vase.cfg:411
+#: The_Memories/scenarios/04c_The_Vase.cfg:410
 msgid "I am not sure, milady but I heard that you had an argument."
 msgstr ""
 
 #. [message]: speaker=Elrilinde
-#: The_Memories/scenarios/04c_The_Vase.cfg:415
+#: The_Memories/scenarios/04c_The_Vase.cfg:414
 msgid "Can we get out of it?"
 msgstr ""
 
 #. [message]: speaker=druid
-#: The_Memories/scenarios/04c_The_Vase.cfg:419
+#: The_Memories/scenarios/04c_The_Vase.cfg:418
 msgid "Yes, everything is all right."
 msgstr ""
 
@@ -1433,54 +1433,54 @@ msgid "Excellent. Our people are getting ready, we should join them."
 msgstr ""
 
 #. [advancement]: id=melee
-#: The_Memories/units/Sylph.cfg:177
+#: The_Memories/units/Sylph.cfg:12
 msgid "better at melee combat"
 msgstr ""
 
 #. [advancement]: id=melee_speed
-#: The_Memories/units/Sylph.cfg:191
+#: The_Memories/units/Sylph.cfg:26
 msgid "faster at melee combat"
 msgstr ""
 
 #. [advancement]: id=web
-#: The_Memories/units/Sylph.cfg:207
+#: The_Memories/units/Sylph.cfg:42
 msgid "better with ethereal web"
 msgstr ""
 
 #. [advancement]: id=web
-#: The_Memories/units/Sylph.cfg:209
+#: The_Memories/units/Sylph.cfg:44
 msgid "better with gossamer"
 msgstr ""
 
 #. [advancement]: id=web_speed
-#: The_Memories/units/Sylph.cfg:225
+#: The_Memories/units/Sylph.cfg:60
 msgid "faster with ethereal web"
 msgstr ""
 
 #. [advancement]: id=web_speed
-#: The_Memories/units/Sylph.cfg:227
+#: The_Memories/units/Sylph.cfg:62
 msgid "faster with gossamer"
 msgstr ""
 
 #. [advancement]: id=faerie
-#: The_Memories/units/Sylph.cfg:244
+#: The_Memories/units/Sylph.cfg:79
 msgid "causing more havoc with faerie fire"
 msgstr ""
 
 #. [advancement]: id=faerie_speed
 #. [advancement]: id=faerie_speed2
-#: The_Memories/units/Sylph.cfg:259
-#: The_Memories/units/Sylph.cfg:275
+#: The_Memories/units/Sylph.cfg:94
+#: The_Memories/units/Sylph.cfg:110
 msgid "faster with faerie fire"
 msgstr ""
 
 #. [advancement]: id=movement
-#: The_Memories/units/Sylph.cfg:290
+#: The_Memories/units/Sylph.cfg:125
 msgid "faster"
 msgstr ""
 
 #. [advancement]: id=movement2
-#: The_Memories/units/Sylph.cfg:304
+#: The_Memories/units/Sylph.cfg:139
 msgid "more dextrous (2% better defenses on all terrains)"
 msgstr ""
 
