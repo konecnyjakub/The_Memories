@@ -25,6 +25,12 @@ test:1.18:
   variables:
     WESNOTH_VERSION: "1.18"
 
+test:1.2:
+  <<: *test_job
+  image: konecnyjakub/wesnoth:1.20
+  variables:
+    WESNOTH_VERSION: "1.20"
+
 announce:gitlab:
   stage: announce
   image: registry.gitlab.com/gitlab-org/release-cli:latest
